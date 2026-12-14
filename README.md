@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Developer Student Community (DSC CMRIT) - Project Foundation
 
 Foundational setup for the Developer Student Community club website built with Next.js (App Router), TypeScript, Tailwind CSS, and Supabase.
@@ -126,3 +127,7 @@ Before implementing features or launching public-facing forms, ensure the follow
 - [ ] **Server-Side Input Validation**: Always validate form submissions on the server using Zod schemas inside Server Actions or Route Handlers before touching the database. Never rely solely on client-side validation.
 - [ ] **Spam & Rate-Limiting**: Implement bot protection (e.g. Cloudflare Turnstile) and IP/user rate-limiting before deploying the public contact form to prevent spam and abuse.
 - [ ] **Environment Variable Safeguards**: Never expose secret/service-role keys (`SUPABASE_SERVICE_ROLE_KEY`) in client bundles or `NEXT_PUBLIC_*` environment variables.
+=======
+# DSC-CMRIT
+🚀 Developers' Club CMRIT is a vibrant tech community for passionate coders, creators, and innovators. Explore exciting projects, events, hackathons, achievements, and opportunities while learning, building, collaborating, and growing together. 💻✨
+>>>>>>> 14cf3b3ace0696f707da4a7bd14633e3c60e6e83
