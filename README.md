@@ -1,5 +1,5 @@
 <<<<<<< HEAD
-# Developer Student Community (DSC CMRIT) - Project Foundation
+# Developer Student Club (DSC CMRIT) - Project Foundation
 
 Foundational setup for the Developer Student Community club website built with Next.js (App Router), TypeScript, Tailwind CSS, and Supabase.
 
